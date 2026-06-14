@@ -1,0 +1,27 @@
+{
+  "name": "PixelRuler",
+  "short_name": "PixelRuler",
+  "description": "Screen ruler and pixel inspector for designers.",
+  "start_url": "/pixelruler-app/",
+  "scope": "/pixelruler-app/",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#ec4899",
+  "categories": [
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/pixelruler-app/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/pixelruler-app/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
